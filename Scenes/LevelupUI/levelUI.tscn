@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c1td4qqvlxxex"]
+
+[ext_resource type="Script" uid="uid://ddlwajtr15ktp" path="res://Scenes/LevelupUI/level_ui_controller.gd" id="1_iubpw"]
+[ext_resource type="Texture2D" uid="uid://ccywqnhsl3oi4" path="res://Scenes/LevelupUI/level Bar-Holder.png" id="1_j414y"]
+[ext_resource type="Texture2D" uid="uid://3uv3gsaarlve" path="res://Scenes/LevelupUI/level Bar-Value.png" id="2_iubpw"]
+
+[node name="LevelBarControl" type="Control" unique_id=419812145]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_iubpw")
+
+[node name="BoxContainer" type="BoxContainer" parent="." unique_id=1023120028]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 4
+alignment = 2
+vertical = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="BoxContainer" unique_id=1060191497]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="BoxContainer/HBoxContainer" unique_id=65126541]
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+
+[node name="bar" type="TextureProgressBar" parent="BoxContainer/HBoxContainer" unique_id=1180893933]
+custom_minimum_size = Vector2(160, 32)
+layout_mode = 2
+size_flags_vertical = 4
+nine_patch_stretch = true
+stretch_margin_left = 8
+stretch_margin_top = 8
+stretch_margin_right = 8
+stretch_margin_bottom = 8
+texture_under = ExtResource("1_j414y")
+texture_progress = ExtResource("2_iubpw")
+
+[node name="number" type="Label" parent="BoxContainer/HBoxContainer" unique_id=914838417]
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(0.70980394, 0.654902, 0.047058824, 1)
+theme_override_colors/font_outline_color = Color(0.11764706, 0.0627451, 0.13725491, 1)
+theme_override_constants/outline_size = 5
+text = "+1"

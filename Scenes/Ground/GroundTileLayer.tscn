@@ -1,0 +1,122 @@
+[gd_scene format=4 uid="uid://br5gh8ibls4s4"]
+
+[ext_resource type="Texture2D" uid="uid://cupalc7wvkokm" path="res://Scenes/Ground/Grounds-Sheet.png" id="1_hd0hj"]
+[ext_resource type="Texture2D" uid="uid://c86vavdm1cba2" path="res://Scenes/Ground/Walls.png" id="2_eib5w"]
+[ext_resource type="Script" uid="uid://cb7xgu4b4hbpv" path="res://Scenes/Ground/ground_layer_path.gd" id="3_eib5w"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_hd0hj"]
+vertices = PackedVector2Array(16, 14, -16, 14, -16, -14, 16, -14)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -14, 16, -14, 16, 14, -16, 14)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_eib5w"]
+vertices = PackedVector2Array(16, 14, -16, 14, -16, -14, 16, -14)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -14, 16, -14, 16, 14, -16, 14)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_8iifs"]
+vertices = PackedVector2Array(16, 14, -16, 14, -16, -14, 16, -14)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -14, 16, -14, 16, 14, -16, 14)])
+agent_radius = 0.0
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_ybyeo"]
+vertices = PackedVector2Array(16, 14, -16, 14, -16, -14, 16, -14)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-16, -14, 16, -14, 16, 14, -16, 14)])
+agent_radius = 0.0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8iifs"]
+texture = ExtResource("1_hd0hj")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_right_corner = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+0:0/0/terrains_peering_bit/bottom_left_corner = 0
+0:0/0/terrains_peering_bit/left_side = 0
+0:0/0/terrains_peering_bit/top_left_corner = 0
+0:0/0/terrains_peering_bit/top_side = 0
+0:0/0/terrains_peering_bit/top_right_corner = 0
+0:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_hd0hj")
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/terrains_peering_bit/right_side = 0
+1:0/0/terrains_peering_bit/bottom_right_corner = 0
+1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/terrains_peering_bit/bottom_left_corner = 0
+1:0/0/terrains_peering_bit/left_side = 0
+1:0/0/terrains_peering_bit/top_left_corner = 0
+1:0/0/terrains_peering_bit/top_side = 0
+1:0/0/terrains_peering_bit/top_right_corner = 0
+1:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_hd0hj")
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/terrains_peering_bit/right_side = 0
+2:0/0/terrains_peering_bit/bottom_right_corner = 0
+2:0/0/terrains_peering_bit/bottom_side = 0
+2:0/0/terrains_peering_bit/bottom_left_corner = 0
+2:0/0/terrains_peering_bit/left_side = 0
+2:0/0/terrains_peering_bit/top_left_corner = 0
+2:0/0/terrains_peering_bit/top_side = 0
+2:0/0/terrains_peering_bit/top_right_corner = 0
+2:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_eib5w")
+3:0/0 = 0
+3:0/0/terrain_set = 0
+3:0/0/terrain = 0
+3:0/0/terrains_peering_bit/right_side = 0
+3:0/0/terrains_peering_bit/bottom_right_corner = 0
+3:0/0/terrains_peering_bit/bottom_side = 0
+3:0/0/terrains_peering_bit/bottom_left_corner = 0
+3:0/0/terrains_peering_bit/left_side = 0
+3:0/0/terrains_peering_bit/top_left_corner = 0
+3:0/0/terrains_peering_bit/top_side = 0
+3:0/0/terrains_peering_bit/top_right_corner = 0
+3:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_8iifs")
+4:0/0 = 0
+4:0/0/terrain_set = 0
+4:0/0/terrain = 0
+4:0/0/terrains_peering_bit/right_side = 0
+4:0/0/terrains_peering_bit/bottom_right_corner = 0
+4:0/0/terrains_peering_bit/bottom_side = 0
+4:0/0/terrains_peering_bit/bottom_left_corner = 0
+4:0/0/terrains_peering_bit/left_side = 0
+4:0/0/terrains_peering_bit/top_left_corner = 0
+4:0/0/terrains_peering_bit/top_side = 0
+4:0/0/terrains_peering_bit/top_right_corner = 0
+4:0/0/navigation_layer_0/polygon = SubResource("NavigationPolygon_ybyeo")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ybyeo"]
+texture = ExtResource("2_eib5w")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.942027, -15.942026, 15.774218, -16.025932, 16.109838, 16.025932, -16.193743, 16.109838)
+0:0/0/custom_data_0 = "wall"
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-15.942027, -15.942026, 15.774218, -16.025932, 16.109838, 16.025932, -16.193743, 16.109838)
+1:0/0/custom_data_0 = "wall"
+
+[sub_resource type="TileSet" id="TileSet_7vl8o"]
+tile_size = Vector2i(32, 28)
+physics_layer_0/collision_layer = 1
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Terrain 0"
+terrain_set_0/terrain_0/color = Color(0.22856781, 0.5476769, 1.92523e-07, 1)
+navigation_layer_0/layers = 1
+custom_data_layer_0/name = "name"
+custom_data_layer_0/type = 4
+sources/0 = SubResource("TileSetAtlasSource_8iifs")
+sources/1 = SubResource("TileSetAtlasSource_ybyeo")
+
+[node name="GroundTileLayer" type="Node2D" unique_id=558800220]
+
+[node name="GroundLayer" type="TileMapLayer" parent="." unique_id=450748570]
+tile_map_data = PackedByteArray("AAACAAMAAAABAAAAAAADAAMAAAACAAAAAAAEAAMAAAAAAAAAAAADAAQAAAACAAAAAAACAAQAAAAEAAAAAAAEAAQAAAABAAAAAAAEAAUAAAABAAAAAAADAAUAAAAEAAAAAAACAAUAAAAEAAAAAAAFAAUAAAAEAAAAAAAFAAQAAAAAAAAAAAAFAAMAAAADAAAAAAAGAAMAAAACAAAAAAAHAAMAAAAEAAAAAAAIAAMAAAAAAAAAAAAJAAMAAAAEAAAAAAAJAAQAAAABAAAAAAAIAAQAAAABAAAAAAAHAAQAAQABAAAAAAAGAAQAAAABAAAAAAAGAAUAAAAAAAAAAAAHAAUAAQABAAAAAAAIAAUAAAADAAAAAAAJAAUAAAADAAAAAAAKAAUAAAAEAAAAAAAKAAQAAQAAAAAAAAALAAUAAAACAAAAAAALAAQAAQAAAAAAAAALAAMAAAAAAAAAAAAKAAMAAAABAAAAAAAMAAMAAAACAAAAAAAMAAQAAAABAAAAAAAMAAUAAAABAAAAAAACAAYAAAADAAAAAAADAAYAAAAAAAAAAAAEAAYAAAACAAAAAAAFAAYAAAAAAAAAAAAGAAYAAAACAAAAAAAHAAYAAQABAAAAAAAIAAYAAAACAAAAAAAJAAYAAAABAAAAAAAKAAYAAAACAAAAAAALAAYAAAABAAAAAAAMAAYAAAABAAAAAAAMAAcAAAAEAAAAAAALAAcAAAADAAAAAAAKAAcAAAADAAAAAAAJAAcAAAAEAAAAAAAIAAcAAAABAAAAAAAGAAcAAAABAAAAAAAFAAcAAAAAAAAAAAAEAAcAAAABAAAAAAADAAcAAAAAAAAAAAACAAcAAAAEAAAAAAACAAgAAAADAAAAAAADAAgAAAADAAAAAAAEAAgAAAAAAAAAAAAFAAgAAAAEAAAAAAAGAAgAAAABAAAAAAAHAAgAAAAEAAAAAAAIAAgAAAACAAAAAAAJAAgAAAADAAAAAAAKAAgAAAACAAAAAAALAAgAAAACAAAAAAAMAAgAAAACAAAAAAAMAAkAAAADAAAAAAALAAkAAAABAAAAAAAKAAkAAAADAAAAAAAJAAkAAAABAAAAAAAIAAkAAAABAAAAAAAHAAkAAAAAAAAAAAAGAAkAAAAEAAAAAAAFAAkAAAACAAAAAAAEAAkAAAAAAAAAAAADAAkAAAABAAAAAAACAAkAAAAAAAAAAAACAAoAAAAAAAAAAAADAAoAAAAEAAAAAAAEAAoAAAADAAAAAAAFAAoAAAAEAAAAAAAGAAoAAAAEAAAAAAAHAAoAAAADAAAAAAAIAAoAAAAEAAAAAAAJAAoAAAAAAAAAAAAKAAoAAAACAAAAAAALAAoAAAABAAAAAAAMAAoAAAAAAAAAAAANAAQAAAADAAAAAAANAAUAAAACAAAAAAANAAYAAAADAAAAAAANAAcAAAACAAAAAAANAAgAAAADAAAAAAAOAAQAAAADAAAAAAAOAAUAAAABAAAAAAAOAAYAAAADAAAAAAAOAAcAAAAEAAAAAAAOAAgAAAAEAAAAAAAPAAQAAAAAAAAAAAAPAAUAAAACAAAAAAAPAAYAAAADAAAAAAAPAAcAAAAAAAAAAAAPAAgAAAACAAAAAAANAAkAAAABAAAAAAANAAoAAAAEAAAAAAAOAAMAAAABAAAAAAAOAAoAAAADAAAAAAAPAAMAAAADAAAAAAAPAAkAAAABAAAAAAAPAAoAAAAAAAAAAAAQAAQAAAADAAAAAAAQAAUAAAABAAAAAAAQAAYAAAAAAAAAAAAQAAkAAAAAAAAAAAANAAMAAAAEAAAAAAAOAAkAAAABAAAAAAACAAEAAAACAAAAAAADAAEAAAACAAAAAAAEAAEAAAABAAAAAAAFAAEAAAACAAAAAAAGAAEAAAAEAAAAAAAHAAEAAAACAAAAAAAIAAEAAAAAAAAAAAAJAAEAAAAAAAAAAAAKAAEAAAAAAAAAAAABAAEAAAAAAAAAAAABAAIAAAABAAAAAAABAAMAAAADAAAAAAABAAQAAAABAAAAAAABAAUAAAAAAAAAAAABAAYAAAAEAAAAAAABAAcAAAAAAAAAAAABAAgAAAADAAAAAAABAAkAAAACAAAAAAABAAoAAAABAAAAAAACAAIAAAAEAAAAAAADAAIAAAADAAAAAAAEAAIAAAAEAAAAAAAFAAIAAAAAAAAAAAAGAAIAAAAAAAAAAAAHAAIAAAABAAAAAAAIAAIAAAAEAAAAAAAJAAIAAAABAAAAAAAKAAIAAAAAAAAAAAALAAEAAAADAAAAAAALAAIAAAACAAAAAAAMAAEAAAAAAAAAAAAMAAIAAAAAAAAAAAANAAEAAAACAAAAAAANAAIAAAAEAAAAAAAOAAEAAAABAAAAAAAOAAIAAAACAAAAAAAPAAEAAAABAAAAAAAPAAIAAAACAAAAAAAQAAEAAAABAAAAAAAQAAIAAAABAAAAAAAQAAMAAAABAAAAAAAQAAcAAAADAAAAAAAQAAgAAAAAAAAAAAAQAAoAAAABAAAAAAAHAAcAAQABAAAAAAA=")
+tile_set = SubResource("TileSet_7vl8o")
+script = ExtResource("3_eib5w")

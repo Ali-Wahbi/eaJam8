@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://crep1a4jphbwf"]
+
+[ext_resource type="Script" uid="uid://dx67d3rerbr1y" path="res://Scenes/EnemySpawner/slime_spawner.gd" id="1_6074g"]
+[ext_resource type="PackedScene" uid="uid://dol7sbad7ug6f" path="res://Scenes/SlimeEnemy/slime.tscn" id="2_18slx"]
+
+[node name="SlimeSpawner" type="Node2D" unique_id=823298098]
+script = ExtResource("1_6074g")
+enemy = ExtResource("2_18slx")

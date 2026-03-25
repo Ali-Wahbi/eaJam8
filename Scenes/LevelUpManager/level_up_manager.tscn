@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://tvd3sjauw2hb"]
+
+[ext_resource type="Script" uid="uid://cvqpbjtifn66" path="res://Scenes/LevelUpManager/level_up_manager.gd" id="1_ddofv"]
+
+[node name="levelUpManager" type="Node2D" unique_id=1353562055]
+script = ExtResource("1_ddofv")
