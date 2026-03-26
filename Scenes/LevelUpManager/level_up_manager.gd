@@ -1,10 +1,10 @@
 extends Node2D
 
-@export var barController: Control
+@export var bar_controller: Control
 
-var currentLevel = 0
-var squashCount = 0
-var squashCountMax = 4
+var current_level = 0
+var squash_count = 0
+var squash_count_max = 4
 
 
 # Called when the node enters the scene tree for the first time.
@@ -13,10 +13,10 @@ func _ready() -> void:
 	pass # Replace with function body.
 
 func addSquash():
-	if currentLevel == 5:
+	if current_level == 5:
 		return
 #	increase count
-	squashCount += 1
+	squash_count += 1
 #	update bar
 	updateUI()
 #	check for level up
@@ -27,29 +27,29 @@ func checkLevelUp():
 #	0 -> 1 => 5 kills
 #	1 -> 2 => 10
 #	2 -> 3 -> 4 -> 5 => 15
-	if squashCount >= squashCountMax:
+	if squash_count >= squash_count_max:
 		levelUp()
 
 
 func levelUp():
-	currentLevel += 1
-	squashCount = 0
+	current_level += 1
+	squash_count = 0
 	setNewMax()
 	
-	var message = "Max" if currentLevel==5 else "+1"
-	barController.showPlusLevel(message)
+	var message = "Max" if current_level==5 else "+1"
+	bar_controller.showPlusLevel(message)
 	
-	if currentLevel != 5:
+	if current_level != 5:
 		await get_tree().create_timer(1).timeout
 		updateUI()
 
 func setNewMax():
-	if currentLevel == 1:
-		squashCountMax = 8
-	if currentLevel > 1:
-		squashCountMax = 13
+	if current_level == 1:
+		squash_count_max = 8
+	if current_level > 1:
+		squash_count_max = 13
 
 func updateUI():
-	var newValue = 100.0 * squashCount/squashCountMax 
-	barController.setBar(newValue)
+	var newValue = 100.0 * squash_count/squash_count_max 
+	bar_controller.setBar(newValue)
 	pass

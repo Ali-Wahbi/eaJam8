@@ -12,6 +12,4 @@ func spawnEnemy():
 	add_sibling.call_deferred(ne)
 	await get_tree().create_timer(2).timeout
 	spawnEnemy()
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+	

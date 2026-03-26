@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bgfl3ao4u8aef"]
+
+[ext_resource type="Script" uid="uid://cw7s8ri8s44yv" path="res://Scenes/EggPrize/egg.gd" id="1_lew6q"]
+[ext_resource type="Texture2D" uid="uid://bp8x1ffv33x26" path="res://Scenes/EggPrize/EggOnPillow.png" id="1_yf63d"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lew6q"]
+radius = 7.0
+height = 22.0
+
+[node name="Egg" type="Node2D" unique_id=3416955]
+script = ExtResource("1_lew6q")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1035771523]
+texture = ExtResource("1_yf63d")
+
+[node name="detectionArea" type="Area2D" parent="." unique_id=1213513370]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="detectionArea" unique_id=1449642318]
+position = Vector2(0, -4)
+shape = SubResource("CapsuleShape2D_lew6q")
+
+[connection signal="body_entered" from="detectionArea" to="." method="_on_detection_area_body_entered"]
