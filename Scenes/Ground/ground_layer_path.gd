@@ -11,7 +11,7 @@ func _ready():
 	
 	astar.region = map_rect
 	astar.cell_size = tile_size
-	astar.offset = tile_size * 0.25
+	astar.offset = tile_size # disable the offset, no need in this case
 	astar.default_compute_heuristic = AStarGrid2D.HEURISTIC_MANHATTAN
 	astar.default_estimate_heuristic = AStarGrid2D.HEURISTIC_MANHATTAN
 	astar.diagonal_mode = AStarGrid2D.DIAGONAL_MODE_NEVER

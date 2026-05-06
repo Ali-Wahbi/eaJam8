@@ -9,7 +9,8 @@ extends Node2D
 @export var damage_color: Color
 @export var move_speed: float = 3
 
-var current_path: Array[Vector2i]
+#var current_path: Array[Vector2i]
+var current_path: PackedVector2Array
 var slime_can_move: bool = true
 
 var data_holder: Node2D
@@ -38,29 +39,36 @@ func setup():
 			staticEgg = data_holder.getEgg()
 			print("found data: ", staticEgg, " -- ", staticTileML)
 
-
+var target_pos
+var target_pos_temp = Vector2.ZERO
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(_delta):
 	if current_path.is_empty() or not staticTileML or not slime_can_move:
 		return
 		
-	var target_position = staticTileML.map_to_local(getFrontAndFlip())
-	global_position = global_position.move_toward(target_position, move_speed)
+	#var target_position = staticTileML.map_to_local(getFrontAndFlip())
+	if target_pos != target_pos_temp:
+		target_pos = getFrontAndFlip()
+		target_pos_temp = target_pos
+	global_position = global_position.move_toward(target_pos, move_speed)
 	
-	if global_position == target_position:
-		current_path.pop_front()
+	if global_position == target_pos:
+		target_pos = getFrontAndFlip()
+		current_path.remove_at(0)
+		var x: Array[Vector2] = []
+		x.pop_front()
 
 func getFrontAndFlip():
 	print("get front Called")
-	sprite.flip_h = prev_posX <= position.x
+	sprite.flip_h = prev_posX > position.x
 	prev_posX = position.x
-	return current_path.front()
+	return current_path[0]
 
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("MouseClick") and selected == self and slime_can_move:
 		health -= 1
-		print(self, " took damage.")
-		print(health)
+		#print(self, " took damage.")
+		#print(health)
 		takeDamageIndicator()
 		checkHealth()
 
@@ -73,10 +81,17 @@ func findDataHolder():
 func findPathToEgg():
 	var walkable = staticTileML.is_point_walkable(staticEgg.position)
 	if walkable:
-		current_path = staticTileML.astar.get_id_path(
+		#current_path = staticTileML.astar.get_id_path(
+			#staticTileML.local_to_map(global_position),
+			#staticTileML.local_to_map(staticEgg.position)
+		#).slice(1)
+		# calculate the egg point with an offset
+		var endPoint = Vector2(staticEgg.position.x - staticTileML.tile_set.tile_size.x, staticEgg.position.y - staticTileML.tile_set.tile_size.y)
+		current_path = staticTileML.astar.get_point_path(
 			staticTileML.local_to_map(global_position),
-			staticTileML.local_to_map(staticEgg.position)
+			staticTileML.local_to_map(endPoint)
 		).slice(1)
+		
 
 
 func _on_damage_area_mouse_entered() -> void:

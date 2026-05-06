@@ -84,7 +84,8 @@ size = Vector2(24, 24)
 [node name="Slime" type="CharacterBody2D" unique_id=1207430484 groups=["Enemy"]]
 script = ExtResource("1_ywliv")
 health = 1
-move_speed = 2.4
+damage_color = Color(1, 0.32410014, 0.25894427, 1)
+move_speed = 0.4
 
 [node name="sprite" type="AnimatedSprite2D" parent="." unique_id=1584465018]
 sprite_frames = SubResource("SpriteFrames_1okmq")

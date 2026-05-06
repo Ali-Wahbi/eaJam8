@@ -1,3 +1,15 @@
 [gd_scene format=3 uid="uid://bhqruu1an6ilc"]
 
+[ext_resource type="Texture2D" uid="uid://c86vavdm1cba2" path="res://Scenes/Ground/Walls.png" id="1_ch43m"]
+[ext_resource type="Script" uid="uid://dkv0g6jnc4twi" path="res://Scenes/dataHolder/data_holder.gd" id="1_ighb7"]
+
 [node name="dataHolder" type="Node2D" unique_id=389224215 groups=["DataHolder"]]
+script = ExtResource("1_ighb7")
+
+[node name="Walls" type="Sprite2D" parent="." unique_id=1366548429]
+visible = false
+modulate = Color(1, 1, 1, 0.5)
+z_index = 2
+position = Vector2(-64, 84)
+texture = ExtResource("1_ch43m")
+hframes = 2

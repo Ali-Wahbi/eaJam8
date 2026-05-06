@@ -1,9 +1,11 @@
 extends Node2D
 
 @export var enemy: PackedScene
+@export var disabled: bool = true
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	spawnEnemy()
+	if not disabled:
+		spawnEnemy()
 	pass # Replace with function body.
 
 func spawnEnemy():
